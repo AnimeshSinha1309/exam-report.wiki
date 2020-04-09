@@ -26,8 +26,8 @@ All the other segments are blocks containing questions of different types, one s
 
 All of these will also have a rendering on the final generated PDF/HTML.
 
-Environment {fill_in}
-* \blank{answer}: A blank to fill in, the answer of the blank is specified in the bracket.
+Environment `{fill_in}`
+* `\blank{answer}`: A blank to fill in, the answer of the blank is specified in the bracket.
 
-Environment {name_these}
-* \count{number}: The number of items to name.
+Environment `{name_these}`
+* `\count{number}`: The number of items to name.
